@@ -23,6 +23,7 @@ generally useful for any small business with a similar shape:
 | [`dev-commons`](https://github.com/naimor-oss/dev-commons) | Cross-cutting docs, ADRs, templates, and tooling shared across the sibling repos. Read [`CONTEXT.md`](https://github.com/naimor-oss/dev-commons/blob/main/CONTEXT.md) first. |
 | [`lab-kit`](https://github.com/naimor-oss/lab-kit) | Generic appliance lab orchestration: VM revert + scenario runner used by every appliance repo. |
 | [`lab-router`](https://github.com/naimor-oss/lab-router) | Small Debian-based lab router VM: NAT + DHCP + DNS forwarder, built from a YAML config. |
+| [`appliance-core`](https://github.com/naimor-oss/appliance-core) | Shared bash libraries (network detection, identity primitives, TUI, hostname, apt helpers, netconfig) vendored into each appliance image at prepare time. |
 | [`samba-addc-appliance`](https://github.com/naimor-oss/samba-addc-appliance) | Samba AD DC appliance image: provision a new forest or join an existing one, with a console-first setup wizard. |
 | [`smb-proxy-appliance`](https://github.com/naimor-oss/smb-proxy-appliance) | SMB1↔SMB3 protocol-version proxy appliance: front a legacy SMB1 file server and re-publish it as a modern AD-joined SMB3 share, with strict locking enforced at the proxy. |
 
